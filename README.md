@@ -15,6 +15,20 @@ Unlike traditional black-box medical AI systems, MedLens provides:
 
 Built for hackathons, designed for real-world deployment.
 
+## My Contribution
+
+This project was developed as part of a hackathon team.
+
+My primary responsibilities included:
+
+- Backend development
+- API integration
+- Database operations
+- Server-side logic implementation
+- System testing and debugging
+
+I collaborated with team members responsible for frontend development, AI/ML modules, and overall system integration.
+
 ---
 
 # 🚀 Core Idea
